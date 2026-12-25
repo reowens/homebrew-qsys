@@ -1,6 +1,6 @@
 cask "qsys-mac-installer" do
-  version "0.1.11"
-  sha256 "4c7fe7a120467d6b8647d7c644a3688f2d734de67db7dc7ee7ea62dffd811260"
+  version "0.1.12"
+  sha256 "4aaa5351c374a8b8732800ecd99eefe7a82a74fd46b2911dfc7cb4b54f0c4d06"
 
   url "https://github.com/reowens/qsys-tools/releases/download/qsys-mac-installer-v#{version}/qsys-mac-installer.dmg"
   name "Q-SYS Mac Installer"
